@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>calculadorab</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='carpcss/ropa.css') }}">
+    </head>
+    <body>
+        <header class=" Titulos">
+            <h1 class="titulo1">Universidad Nacional Experimental Politécnica de la Fuerza Armada Nacional Bolivariana</h1>
+            <h2> Calculadora U.N.E.F.A</h2>
+        </header>
+        <div class="contenedorp">
+            <div class="dereimag">
+                <img src="{{ url_for('static', filename='carppng/inicio.png') }}" class="escudo" alt="El escudo de la unefa">
+            </div>
+            <div class="parted">
+                <div class="calculadora">
+                    <form action="/calcular" method="POST" class="operacionv">
+                        <input type="text" class="ventana_operaciones" name="pantalla" value="{{ salida_de_numeros }}" readonly>
+                        <div class="botonesc">
+                            <button type="submit" name="boton" value="7" class="b7">7</button>
+                            <button type="submit" name="boton" value="8" class="b8">8</button>
+                            <button type="submit" name="boton" value="9" class="b9">9</button>
+                            <button type="submit" name="boton" value="DEL" class="bDELAC">DEL</button>
+                            <button type="submit" name="boton" value="AC" class="bDELAC">AC</button>
+                            <button type="submit" name="boton" value="4" class="b4">4</button>
+                            <button type="submit" name="boton" value="5" class="b5">5</button>
+                            <button type="submit" name="boton" value="6" class="b6">6</button>
+                            <button type="submit" name="boton" value="*" class="bsigno">*</button>
+                            <button type="submit" name="boton" value="/" class="bsigno">/</button>
+                            <button type="submit" name="boton" value="1" class="b1">1</button>
+                            <button type="submit" name="boton" value="2" class="b2">2</button>
+                            <button type="submit" name="boton" value="3" class="b3">3</button>
+                            <button type="submit" name="boton" value="+" class="bsigno">+</button>
+                            <button type="submit" name="boton" value="-" class="bsigno">-</button>
+                            <button type="submit" name="boton" value="%" class="bsigno">%</button>
+                            <button type="submit" name="boton" value="0" class="b0">0</button>
+                            <button type="submit" name="boton" value="." class="bsigno">.</button>
+                            <button type="submit" name="boton" value="=" class="bigual">=</button>
+                        </div>
+                    </form> 
+                </div>
+                <footer class="Integrantes">
+                    <p><strong>Integrantes:</strong></p>
+                    <p class="Tsamu">Samuel Caruci 31.160.100 <br> Francisbel Pineda 30.867.082 <br> Hernán Perez 31.838.671 <br> Enyerber Duran 32.573.291 </p>
+                </footer>
+            <div>
+        </div>
+    </body>
+</html>

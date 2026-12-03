@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.Titulos{
+    text-align: center;
+    background-color: rgb(233, 51, 19);
+}
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 100vw;
+    margin: 0;
+}
+.contenedorp{
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+    box-sizing: border-box;
+    overflow: hidden;
+    background-color: rgb(195, 206, 211);
+}
+.parted{
+    flex: 1;
+    place-items: center;
+}
+.calculadora{ position: relative;
+    width: 365px;
+    height: 390px;
+    top: 20%;
+    max-width: 100%;
+    padding: 2.3rem;
+    place-items: center;
+    border-radius: 1.5rem;
+    background-color: rgb(0, 0, 0);
+}
+.dereimag{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    height: 100%;
+}
+.escudo{
+    width: 60%;
+}
+.ventana_operaciones{ position: relative;
+
+    top: -20px;
+    width: 342px;
+    height: 50PX;
+    text-align: right;
+    font-size: 30px;
+}
+.botonesc{ position: relative;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    height: 30px;
+}
+.botonesc button:hover { 
+    opacity: 0.8; cursor: pointer;
+}
+.botonesc button{
+    background-color: rgb(95, 93, 93);
+    color: aliceblue;
+}
+.botonesc button.bDELAC {
+    background-color: rgb(255, 0, 0);
+}
+.botonesc button.bsigno {
+    background-color: rgb(21, 123, 219);
+}
+.botonesc button{
+    width: 60px;
+    height: 65px;
+    font-size: 20px;
+}
+.botonesc button.bigual {
+    grid-column: span 2;
+    width: 100%;
+    background-color: rgb(21, 123, 219);
+
+}
+.Integrantes { position: relative;
+    top: 17%;
+    right: -35%;
+    text-align: right;
+}
