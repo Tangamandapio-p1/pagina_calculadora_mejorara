@@ -28,7 +28,7 @@ def calcular():
                 else:
                     dato_corregido += letra
             expresion = dato_corregido
-            # 1. Separar números y operadores sin .append()
+            # Separar números y signos
             chara = []
             numero_actual = ""
 
@@ -47,8 +47,8 @@ def calcular():
             if numero_actual != "":
                 chara += [numero_actual]
 
-            # 3. Multiplicación (*) y División (/)
-            # Validar que no empiece ni termine con operador (ej: "/100" o "5*")
+            # Multiplicación y División 
+            # arreglamos problemas
             if chara == [] or chara[0] in "+-*/" or chara[-1] in "+-*/":
                 nuevo_dato = "Error"
             else:
@@ -66,7 +66,7 @@ def calcular():
                     else:
                         i += 1
 
-                # 4. Suma (+) y Resta (-)
+                # Suma y Resta haciendo referencia a undertale
                 total = float(chara[0])
                 i = 1
                 while i < len(chara):
