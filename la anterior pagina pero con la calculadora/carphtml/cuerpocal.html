@@ -17,7 +17,9 @@
             <div class="parted">
                 <div class="calculadora">
                     <form action="/calcular" method="POST" class="operacionv">
-                        <input type="text" class="ventana_operaciones" name="pantalla" value="{{ salida_de_numeros }}" readonly>
+                        <input type="hidden" name="pantalla" value="{{ salida_de_numeros }}">
+                        <div class="ventana_operaciones">{{ salida_de_numeros }}</div>
+
                         <div class="botonesc">
                             <button type="submit" name="boton" value="7" class="b7">7</button>
                             <button type="submit" name="boton" value="8" class="b8">8</button>
